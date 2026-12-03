@@ -1,7 +1,7 @@
 @font-face {
-    font-family: Ubuntu;
-    src: url(/assets/fonts/Ubuntu/Ubuntu-Medium.ttf) format('truetype');
-    font-weight: 400;
+    font-family: Comfortaa;
+    src: url(/assets/fonts/Comfortaa/Comfortaa-VariableFont_wght.ttf) format('truetype');
+    font-weight: 300 700;
     font-style: normal;
     font-display: swap;
 }
@@ -62,7 +62,7 @@ body {
 
 .header_up_logo a {
     text-decoration: none;
-    font-family: Ubuntu, sans-serif;
+    font-family: Comfortaa, sans-serif;
     font-size: 40px;
     color: white;
     font-weight: normal;
