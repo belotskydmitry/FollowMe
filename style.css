@@ -43,7 +43,7 @@ body {
     padding: 0;
     display: flex;
     flex-direction: column;
-    background: #3CA164;
+    background: #5285E8;
     gap: 5px;
 }
 
@@ -66,10 +66,6 @@ body {
     font-size: 40px;
     color: white;
     font-weight: normal;
-}
-
-.header_up_logo_by {
-    color: #E63946;
 }
 
 .header_up_logo h1 {
@@ -107,7 +103,7 @@ body {
 }
 
 .header_up_search_input::placeholder {
-    color:#3CA164;
+    color: #5285E8;
 }
 
 .header_up_search_button {
@@ -119,7 +115,7 @@ body {
     cursor: pointer;
     padding: 10px;
     border-radius: 50%;
-    color: #3CA164;
+    color: #5285E8;
     flex-shrink: 0;
 }
 
@@ -150,7 +146,7 @@ body {
 }
 
 .header_down_menu a:hover {
-    color: #E63946;
+    color: #A8E4A0;
 }
 
 .main {
