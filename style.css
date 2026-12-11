@@ -158,7 +158,7 @@ body {
 }
 
 .main h2 {
-    color: #3CA164;
+    color: #5285E8;
     margin-bottom: 30px;
     font-size: 25px;
     text-align: center;
@@ -188,7 +188,7 @@ body {
 .main a {
     display: block;
     text-decoration: none;
-    color: #3CA164;
+    color: #5285E8;
     font-size: 15px;
     font-weight: 500;
     transition: color 0.3s ease, transform 0.3s ease;
@@ -196,7 +196,7 @@ body {
 }
 
 .main a:hover {
-    color: #E63946;
+    color: #A8E4A0;
     transform: translateY(-5px);
 }
 
@@ -205,13 +205,13 @@ body {
     box-shadow: 0 10px 20px rgba(0,0,0,0.12);
 }
 
-.main_bloggers, .main_photographers, .main_videomakers, .main_designers, .main_stylists, .main_experts {
+.main_bloggers, .main_photographers, .main_designers, .main_stylists, .main_experts {
     width: 100%;
     max-width: 1200px;
     margin-bottom: 50px;
 }
 
-.main_bloggers_creators, .main_photographers_creators, .main_videomakers_creators, .main_designers_creators, .main_stylists_creators, .main_experts_creators {
+.main_bloggers_creators, .main_photographers_creators, .main_designers_creators, .main_stylists_creators, .main_experts_creators {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 30px;
@@ -226,7 +226,7 @@ body {
     justify-content: center;
     text-align: center;
     padding: 60px 20px;
-    color: #3CA164;
+    color: #5285E8;
     width: 100%;
     max-width: 400px;
     margin: 0 auto;
@@ -234,7 +234,7 @@ body {
 
 .main_no-results h3 {
     font-size: 25px;
-    color: #3CA164;
+    color: #5285E8;
     margin-bottom: 10px;
 }
 
@@ -245,7 +245,7 @@ body {
     justify-content: space-between;
     padding: 20px 0;
     gap: 25px;
-    background: #3CA164;
+    background: #5285E8;
 }
 
 .footer_up {
@@ -265,15 +265,11 @@ body {
 
 .footer_up_logo a {
     text-decoration: none;
-    font-family: Carter_One, sans-serif;
+    font-family: Comfortaa, sans-serif;
     font-size: 32px;
     color: white;
     font-weight: normal;
     line-height: 1.1;
-}
-
-.footer_up_logo_by {
-    color: #E63946;
 }
 
 .footer_up_logo p {
@@ -299,7 +295,7 @@ body {
 }
 
 .footer_up_menu a:hover {
-    color: #E63946;
+    color: #A8E4A0;
 }
 
 .footer_up_contacts {
@@ -322,7 +318,7 @@ body {
 }
 
 .footer_up_contacts a:hover {
-    color: #E63946;
+    color: #A8E4A0;
 }
 
 .footer_down {
@@ -342,7 +338,7 @@ body {
 }
 
 .footer_down a:hover {
-    color: #E63946;
+    color: #A8E4A0;
 }
 
 .footer_down_legal {
@@ -355,7 +351,7 @@ body {
 }
 
 .footer_down_offer:hover {
-    color: #E63946;
+    color: #A8E4A0;
 }
 
 .cookie-banner {
@@ -419,7 +415,7 @@ body {
 
 .cookie-btn-accept {
     background-color: #ffffff !important;
-    color: #3CA164 !important;
+    color: #5285E8 !important;
     border: 1px solid #ffffff !important; 
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
